@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" role="img" aria-label="AuraCharge Dock">
+  <rect width="400" height="300" fill="#2d2d2e"/>
+  <rect x="120" y="100" width="160" height="100" rx="20" fill="#3d3d42" stroke="#c45c26" stroke-width="3"/>
+  <circle cx="200" cy="150" r="28" fill="#c45c26" opacity="0.5"/>
+  <text x="200" y="260" text-anchor="middle" fill="#f8f6f3" font-family="system-ui,sans-serif" font-size="18" font-weight="600">AuraCharge Dock</text>
+</svg>

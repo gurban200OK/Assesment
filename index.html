@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AuraPods Pro — Product Page</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.pexels.com" />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Exercise 1: Sticky responsive navigation -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#" class="nav__logo">Aura<span>Shop</span></a>
+
+      <input type="checkbox" id="nav-toggle" class="nav__toggle-input" aria-hidden="true" />
+      <label for="nav-toggle" class="nav__hamburger" aria-label="Open or close menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <ul class="nav__menu">
+        <li><a href="#product">Product</a></li>
+        <li><a href="#related">Related</a></li>
+        <li><a href="#pricing">Plans</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#order">Order</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- E-commerce product hero -->
+    <section id="product" class="product-hero">
+      <div class="product-hero__gallery">
+        <figure class="product-hero__main">
+          <img
+            id="product-main-image"
+            src="https://images.pexels.com/photos/3780681/pexels-photo-3780681.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800&amp;h=800&amp;fit=crop"
+            alt="AuraPods Pro wireless headphones — main view"
+            width="600"
+            height="600"
+            referrerpolicy="no-referrer"
+            onerror="this.onerror=null;this.src='images/product-main.svg'"
+          />
+        </figure>
+        <div class="product-hero__thumbs" role="list" aria-label="Additional product images">
+          <button type="button" class="thumb thumb--active" aria-label="Black color" data-src="https://images.pexels.com/photos/3780681/pexels-photo-3780681.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800&amp;h=800&amp;fit=crop">
+            <img src="https://images.pexels.com/photos/3780681/pexels-photo-3780681.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=150&amp;h=150&amp;fit=crop" alt="" width="72" height="72" referrerpolicy="no-referrer" />
+          </button>
+          <button type="button" class="thumb" aria-label="White color" data-src="https://images.pexels.com/photos/4158072/pexels-photo-4158072.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800&amp;h=800&amp;fit=crop">
+            <img src="https://images.pexels.com/photos/4158072/pexels-photo-4158072.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=150&amp;h=150&amp;fit=crop" alt="" width="72" height="72" referrerpolicy="no-referrer" />
+          </button>
+          <button type="button" class="thumb" aria-label="Retail box" data-src="https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?auto=format&amp;fit=crop&amp;w=800&amp;q=80">
+            <img src="https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?auto=format&amp;fit=crop&amp;w=150&amp;q=80" alt="" width="72" height="72" referrerpolicy="no-referrer" />
+          </button>
+        </div>
+      </div>
+
+      <div class="product-hero__details">
+        <p class="product-hero__badge">New · In stock</p>
+        <h1 class="product-hero__title">AuraPods Pro</h1>
+        <p class="product-hero__subtitle">Active noise cancellation · 40-hour battery · IPX5</p>
+
+        <div class="product-hero__rating" aria-label="4.8 stars, 324 reviews">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <span>4.8</span>
+          <a href="#faq">(324 reviews)</a>
+        </div>
+
+        <p class="product-hero__price">
+          <span class="product-hero__price-current">$189</span>
+          <span class="product-hero__price-old">$249</span>
+          <span class="product-hero__price-save">24% off</span>
+        </p>
+
+        <p class="product-hero__desc">
+          Premium wireless headphones with deep bass, clear calls, and multi-device Bluetooth 5.3.
+          Perfect for work, workouts, and travel.
+        </p>
+
+        <fieldset class="product-hero__options">
+          <legend>Color</legend>
+          <label class="color-swatch">
+            <input type="radio" name="color" value="black" checked />
+            <span class="color-swatch__dot color-swatch__dot--black" title="Black"></span>
+            Black
+          </label>
+          <label class="color-swatch">
+            <input type="radio" name="color" value="white" />
+            <span class="color-swatch__dot color-swatch__dot--white" title="White"></span>
+            White
+          </label>
+          <label class="color-swatch">
+            <input type="radio" name="color" value="navy" />
+            <span class="color-swatch__dot color-swatch__dot--navy" title="Navy"></span>
+            Navy
+          </label>
+        </fieldset>
+
+        <div class="product-hero__actions">
+          <label class="qty">
+            <span class="visually-hidden">Quantity</span>
+            <input type="number" min="1" max="10" value="1" />
+          </label>
+          <!-- Challenge 2: Tooltip on CTA -->
+          <button
+            type="button"
+            class="btn btn--primary btn--cart"
+            data-tooltip="Add to cart and go to checkout"
+          >
+            Add to cart
+          </button>
+          <button
+            type="button"
+            class="btn btn--ghost"
+            data-tooltip="Add to wishlist"
+            aria-label="Add to wishlist"
+          >
+            ♡
+          </button>
+        </div>
+
+        <!-- Challenge 3: Loading spinner (shown on add-to-cart) -->
+        <div class="loading-overlay" id="loading-overlay" hidden aria-live="polite">
+          <div class="spinner" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+          <p>Adding to cart...</p>
+        </div>
+
+        <ul class="product-hero__features">
+          <li>Free shipping on orders $50+</li>
+          <li>14-day returns</li>
+          <li>2-year warranty</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Exercise 2: Card components (related products) -->
+    <section id="related" class="section">
+      <div class="section__header">
+        <h2>Related products</h2>
+        <p>More items you might like</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card__image-wrap">
+            <img
+              class="card__image"
+              src="https://images.pexels.com/photos/1649771/pexels-photo-1649771.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800&amp;h=600&amp;fit=crop"
+              alt="AuraPods Lite"
+              width="400"
+              height="300"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+              onerror="this.onerror=null;this.src='images/card-lite.svg'"
+            />
+          </div>
+          <div class="card__body">
+            <div class="card__tags">
+              <span class="tag">Best seller</span>
+              <span class="tag tag--muted">Headphones</span>
+            </div>
+            <h3 class="card__title">AuraPods Lite</h3>
+            <p class="card__desc">Lightweight everyday headphones with 24-hour battery life.</p>
+            <div class="card__footer">
+              <span class="card__price">$99</span>
+              <a href="#" class="btn btn--small">View details</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__image-wrap">
+            <img
+              class="card__image"
+              src="https://images.pexels.com/photos/4480502/pexels-photo-4480502.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800&amp;h=600&amp;fit=crop"
+              alt="AuraCharge Dock"
+              width="400"
+              height="300"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+              onerror="this.onerror=null;this.src='images/card-dock.svg'"
+            />
+          </div>
+          <div class="card__body">
+            <div class="card__tags">
+              <span class="tag">Accessory</span>
+            </div>
+            <h3 class="card__title">AuraCharge Dock</h3>
+            <p class="card__desc">3-in-1 wireless charging station for earbuds and phone.</p>
+            <div class="card__footer">
+              <span class="card__price">$59</span>
+              <a href="#" class="btn btn--small">View details</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card__image-wrap">
+            <img
+              class="card__image"
+              src="https://images.pexels.com/photos/3825517/pexels-photo-3825517.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800&amp;h=600&amp;fit=crop"
+              alt="AuraCase Pro"
+              width="400"
+              height="300"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+              onerror="this.onerror=null;this.src='images/card-case.svg'"
+            />
+          </div>
+          <div class="card__body">
+            <div class="card__tags">
+              <span class="tag">New</span>
+              <span class="tag tag--muted">Case</span>
+            </div>
+            <h3 class="card__title">AuraCase Pro</h3>
+            <p class="card__desc">Magnetic protective case with a compact, water-resistant design.</p>
+            <div class="card__footer">
+              <span class="card__price">$29</span>
+              <a href="#" class="btn btn--small">View details</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Exercise 3: Pricing table -->
+    <section id="pricing" class="section section--alt">
+      <div class="section__header">
+        <h2>Warranty &amp; service plans</h2>
+        <p>Choose extra protection for your product</p>
+      </div>
+      <div class="pricing">
+        <article class="pricing__tier">
+          <h3 class="pricing__name">Basic</h3>
+          <p class="pricing__price"><span>$0</span> / included</p>
+          <ul class="pricing__features">
+            <li>2-year manufacturer warranty</li>
+            <li>Standard support</li>
+            <li>Online guides</li>
+          </ul>
+          <button type="button" class="btn btn--outline" disabled>Included</button>
+        </article>
+
+        <article class="pricing__tier pricing__tier--featured">
+          <span class="pricing__badge">Recommended</span>
+          <h3 class="pricing__name">Pro</h3>
+          <p class="pricing__price"><span>$19</span> / year</p>
+          <ul class="pricing__features">
+            <li>Accidental damage coverage</li>
+            <li>24/7 priority support</li>
+            <li>Free replacement ear tips</li>
+            <li>Annual professional cleaning</li>
+          </ul>
+          <button type="button" class="btn btn--primary">Select plan</button>
+        </article>
+
+        <article class="pricing__tier">
+          <h3 class="pricing__name">Enterprise</h3>
+          <p class="pricing__price"><span>$49</span> / year</p>
+          <ul class="pricing__features">
+            <li>Corporate account management</li>
+            <li>Bulk purchase discounts</li>
+            <li>Dedicated account manager</li>
+            <li>API integration</li>
+            <li>99.9% SLA</li>
+          </ul>
+          <button type="button" class="btn btn--outline">Contact sales</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- Exercise 5: CSS Grid gallery -->
+    <section id="gallery" class="section">
+      <div class="section__header">
+        <h2>Lifestyle gallery</h2>
+        <p>AuraPods Pro in the real world</p>
+      </div>
+      <div class="gallery">
+        <figure class="gallery__item gallery__item--tall">
+          <img src="https://images.pexels.com/photos/4498213/pexels-photo-4498213.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=900&amp;fit=crop" alt="Workout mode" width="500" height="700" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='images/gallery-1.svg'" />
+          <figcaption class="gallery__overlay">Workout mode</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Studio quality sound" width="500" height="375" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='images/gallery-2.svg'" />
+          <figcaption class="gallery__overlay">Studio quality</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <img src="https://images.pexels.com/photos/3182812/pexels-photo-3182812.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=450&amp;fit=crop" alt="At the office" width="500" height="375" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='images/gallery-3.svg'" />
+          <figcaption class="gallery__overlay">At the office</figcaption>
+        </figure>
+        <figure class="gallery__item gallery__item--wide">
+          <img src="https://images.pexels.com/photos/2414781/pexels-photo-2414781.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900&amp;h=500&amp;fit=crop" alt="Travel ready" width="700" height="375" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='images/gallery-4.svg'" />
+          <figcaption class="gallery__overlay">Travel ready</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <img src="https://images.pexels.com/photos/1763075/pexels-photo-1763075.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=450&amp;fit=crop" alt="Night listening" width="500" height="375" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='images/gallery-5.svg'" />
+          <figcaption class="gallery__overlay">Night listening</figcaption>
+        </figure>
+        <figure class="gallery__item">
+          <img src="https://images.pexels.com/photos/337909/pexels-photo-337909.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=450&amp;fit=crop" alt="Premium materials" width="500" height="375" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='images/gallery-6.svg'" />
+          <figcaption class="gallery__overlay">Premium materials</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Exercise 4: Multi-step form -->
+    <section id="order" class="section section--alt">
+      <div class="section__header">
+        <h2>Order form</h2>
+        <p>Complete your order in 3 steps</p>
+      </div>
+
+      <form class="order-form" id="order-form" novalidate>
+        <div class="progress" role="progressbar" aria-valuenow="1" aria-valuemin="1" aria-valuemax="3" aria-label="Order steps">
+          <div class="progress__track">
+            <div class="progress__fill" style="width: 33%"></div>
+          </div>
+          <ol class="progress__steps">
+            <li class="progress__step progress__step--active" data-step="1">1. Product</li>
+            <li class="progress__step" data-step="2">2. Shipping</li>
+            <li class="progress__step" data-step="3">3. Payment</li>
+          </ol>
+        </div>
+
+        <!-- Step 1 -->
+        <fieldset class="form-step form-step--active" data-step="1">
+          <legend>Product selection</legend>
+
+          <label class="field">
+            <span>Product model</span>
+            <select name="model" required>
+              <option value="">Choose...</option>
+              <option value="pro" selected>AuraPods Pro — $189</option>
+              <option value="lite">AuraPods Lite — $99</option>
+            </select>
+          </label>
+
+          <fieldset class="field-group">
+            <span class="field-group__label">Color (custom radio)</span>
+            <label class="custom-radio">
+              <input type="radio" name="form-color" value="black" checked required />
+              <span class="custom-radio__mark"></span>
+              Black
+            </label>
+            <label class="custom-radio">
+              <input type="radio" name="form-color" value="white" />
+              <span class="custom-radio__mark"></span>
+              White
+            </label>
+          </fieldset>
+
+          <fieldset class="field-group">
+            <span class="field-group__label">Add-ons (custom checkbox)</span>
+            <label class="custom-check">
+              <input type="checkbox" name="addon-case" />
+              <span class="custom-check__mark"></span>
+              AuraCase Pro (+$29)
+            </label>
+            <label class="custom-check">
+              <input type="checkbox" name="addon-warranty" />
+              <span class="custom-check__mark"></span>
+              Pro warranty (+$19/year)
+            </label>
+          </fieldset>
+
+          <label class="field">
+            <span>Email</span>
+            <input type="email" name="email" placeholder="you@email.com" required />
+          </label>
+        </fieldset>
+
+        <!-- Step 2 -->
+        <fieldset class="form-step" data-step="2" hidden>
+          <legend>Shipping details</legend>
+
+          <label class="field">
+            <span>Full name</span>
+            <input type="text" name="name" placeholder="Jane Doe" required minlength="3" />
+          </label>
+
+          <label class="field">
+            <span>Phone</span>
+            <input type="tel" name="phone" placeholder="+1 (555) 000-0000" required minlength="10" />
+          </label>
+
+          <label class="field">
+            <span>Address</span>
+            <textarea name="address" rows="3" placeholder="Street, building, apartment" required minlength="10"></textarea>
+          </label>
+
+          <fieldset class="field-group">
+            <span class="field-group__label">Shipping method</span>
+            <label class="custom-radio">
+              <input type="radio" name="shipping" value="standard" checked />
+              <span class="custom-radio__mark"></span>
+              Standard (2–3 days) — Free
+            </label>
+            <label class="custom-radio">
+              <input type="radio" name="shipping" value="express" />
+              <span class="custom-radio__mark"></span>
+              Express (24 hours) — $9
+            </label>
+          </fieldset>
+        </fieldset>
+
+        <!-- Step 3 -->
+        <fieldset class="form-step" data-step="3" hidden>
+          <legend>Payment</legend>
+
+          <label class="field">
+            <span>Card number</span>
+            <input type="text" name="card" placeholder="0000 0000 0000 0000" required pattern="[0-9\s]{16,19}" />
+          </label>
+
+          <div class="field-row">
+            <label class="field">
+              <span>Expiry date</span>
+              <input type="text" name="expiry" placeholder="MM/YY" required pattern="(0[1-9]|1[0-2])\/[0-9]{2}" />
+            </label>
+            <label class="field">
+              <span>CVV</span>
+              <input type="text" name="cvv" placeholder="123" required pattern="[0-9]{3,4}" />
+            </label>
+          </div>
+
+          <label class="custom-check">
+            <input type="checkbox" name="terms" required />
+            <span class="custom-check__mark"></span>
+            I agree to the <a href="#">terms and conditions</a>
+          </label>
+        </fieldset>
+
+        <div class="form-actions">
+          <button type="button" class="btn btn--ghost" id="btn-prev" hidden>Back</button>
+          <button type="button" class="btn btn--primary" id="btn-next">Next</button>
+          <button type="submit" class="btn btn--primary" id="btn-submit" hidden data-tooltip="Confirm your order">
+            Place order
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Challenge 1: CSS-only accordion (FAQ) -->
+    <section id="faq" class="section">
+      <div class="section__header">
+        <h2>Frequently asked questions</h2>
+        <p>CSS-only accordion (no JavaScript)</p>
+      </div>
+
+      <div class="accordion">
+        <div class="accordion__item">
+          <input type="checkbox" id="section1" class="accordion__toggle" />
+          <label for="section1" class="accordion__label">How long does the battery last?</label>
+          <div class="accordion__content">
+            <p>AuraPods Pro delivers up to 40 hours of music on a single charge, or about 32 hours with active noise cancellation enabled. With the charging case, you get 120+ hours total.</p>
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <input type="checkbox" id="section2" class="accordion__toggle" />
+          <label for="section2" class="accordion__label">Is it water resistant?</label>
+          <div class="accordion__content">
+            <p>Yes. With an IPX5 rating, they resist sweat and light rain. They are not designed for swimming or full submersion.</p>
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <input type="checkbox" id="section3" class="accordion__toggle" />
+          <label for="section3" class="accordion__label">What is the return policy?</label>
+          <div class="accordion__content">
+            <p>You can return unused items in the original packaging within 14 days. Free shipping applies to orders of $50 and above.</p>
+          </div>
+        </div>
+
+        <div class="accordion__item">
+          <input type="checkbox" id="section4" class="accordion__toggle" />
+          <label for="section4" class="accordion__label">Which devices are supported?</label>
+          <div class="accordion__content">
+            <p>Bluetooth 5.3 works with iOS, Android, Windows, and macOS. You can connect to two devices at the same time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 AuraShop — HTML &amp; CSS Assessment</p>
+    <p class="site-footer__note">All exercises and challenges are integrated on this page.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

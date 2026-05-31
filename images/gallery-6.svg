@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="375" viewBox="0 0 500 375" role="img" aria-label="Premium materials">
+  <rect width="500" height="375" fill="#2a2a2e"/>
+  <rect x="100" y="80" width="300" height="200" rx="12" fill="#3d3d42" stroke="#c45c26" stroke-width="2"/>
+  <text x="250" y="320" text-anchor="middle" fill="#f8f6f3" font-family="system-ui,sans-serif" font-size="26" font-weight="600">Premium Materials</text>
+</svg>

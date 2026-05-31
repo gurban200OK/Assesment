@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="375" viewBox="0 0 500 375" role="img" aria-label="Night listening">
+  <rect width="500" height="375" fill="#141416"/>
+  <circle cx="250" cy="160" r="60" fill="#c45c26" opacity="0.35"/>
+  <text x="250" y="280" text-anchor="middle" fill="#f8f6f3" font-family="system-ui,sans-serif" font-size="28" font-weight="600">Night Listening</text>
+</svg>
